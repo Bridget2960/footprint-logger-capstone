@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footprint Logger Capstone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-card">
+        <h1>🌱 Footprint Logger</h1>
+        
+        <div class="user-box">
+            <input type="text" id="username" placeholder="Enter your name">
+            <button onclick="saveUser()">Set Profile</button>
+            <p id="welcome-msg"></p>
+        </div>
+
+        <div class="log-box">
+            <h3>Record Activity</h3>
+            <select id="activity-type">
+                <option value="1.2">🚗 Car Trip (Small)</option>
+                <option value="2.5">🚗 Car Trip (Long)</option>
+                <option value="0.8">🥩 Meat Meal</option>
+                <option value="0.3">💡 Daily Electricity</option>
+            </select>
+            <button onclick="addLog()">Log Activity</button>
+        </div>
+
+        <div class="insight-engine">
+            <h3>Carbon Insights</h3>
+            <div class="total-display">Total: <span id="total-co2">0.00</span> kg CO2</div>
+            <p id="tips"></p>
+            <ul id="history-list"></ul>
+            <button onclick="resetData()" class="reset-btn">Clear All Data</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
